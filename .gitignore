@@ -1,0 +1,29 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Env / secrets
+.env
+.env.*
+
+# Claude Code session data
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Older report drafts (keep only the latest copy under docs/)
+/OBB_SolarVision_Report_v2.docx
+/OBB_SolarVision_Report_v3.docx
+/OBB_SolarVision_Report_v4.docx
